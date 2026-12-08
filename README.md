@@ -92,7 +92,3 @@ src/
 
 ## README.md
 Write it in English and Persian. Include: project description, a screenshot placeholder, how to run (`npm install`, `npm run dev`), how to edit src/config.ts, and how to deploy to GitHub Pages (Settings → Pages → Source: GitHub Actions).
-
-## Git
-- Add a .gitignore for Node/Vite.
-- First commit message: "Initial commit: Yalda Night golden letter invitation"
