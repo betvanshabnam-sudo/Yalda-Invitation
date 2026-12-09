@@ -1,4 +1,4 @@
-# Invitation-
+# Yalda Invitation
 Build a single-page, mobile-first digital invitation website for a Yalda Night (شب یلدا) party, ready to push to a GitHub repository and deploy on GitHub Pages.
 
 ## Tech stack
